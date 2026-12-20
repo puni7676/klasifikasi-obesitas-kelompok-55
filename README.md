@@ -13,7 +13,6 @@ Proyek ini membandingkan algoritma klasifikasi untuk mengelompokkan tujuh katego
 | `README.md` | Deskripsi, petunjuk menjalankan, dan atribusi dataset |
 | `Data Science_Kelompok 55_Obesitas.ipynb` | Notebook asli kelompok, lengkap dengan kode, analisis, dan output |
 | `Obesity_prediction.csv` | Dataset yang digunakan dalam notebook |
-| `requirements.txt` | Daftar pustaka Python yang diperlukan |
 
 ## Cara menjalankan di Google Colab
 1. Unduh notebook (.ipynb) dan dataset CSV dari repository ini (atau gunakan tombol Code → Download ZIP, lalu ekstrak).
